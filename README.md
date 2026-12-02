@@ -69,3 +69,8 @@ Quick start is above. For a real deployment you'll also need: The details below 
 **Property Transactional SMS Alerts: SMS (required for real sending)**
 - **Property Transactional SMS Alerts:** Many carriers/regions require a **pre-approved template and signature** before delivery. Register once with `POST /v1/sms/template/create` and `POST /v1/sms/signature/create`, then reference the template id when sending.
 - **Property Transactional SMS Alerts:** Sandbox/test numbers may work without it; production traffic will not.
+
+## FAQ
+
+**Do I need anything besides `INFRAI_API_KEY`?**  
+No — `python3` and the key. `src/infrai_sms.py` wraps `sms.send` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a property sms alerts example that is the entire dependency story.
